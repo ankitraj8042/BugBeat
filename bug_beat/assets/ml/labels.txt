@@ -1,0 +1,5 @@
+Halyomorpha_halys
+Myzus_persicae
+Nezara_viridula
+Trialeurodes_vaporariorum
+Tuta_absoluta

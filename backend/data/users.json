@@ -1,0 +1,35 @@
+[
+  {
+    "id": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "name": "Sushil S C",
+    "email": "sushil@gmail.com",
+    "password": "$2b$12$v78ZTR9TsRKEL0P5cNI7M.SMDSZNZwZ6aexBSKa015ZC2yOmQXyXC",
+    "phone": "9876543210",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "37.4220, -122.0840",
+    "createdAt": "2025-12-01T09:09:41.447727"
+  },
+  {
+    "id": "50805f40-ba79-4501-bf2a-c0005d0d4565",
+    "name": "Soujanya",
+    "email": "Soujanya@gmail.com",
+    "password": "$2b$12$muFYSMNlVWX/uPIchwoTm.qqiguon5RxDpg57Ully8JuxvRD1jGcy",
+    "phone": "1234567890",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "37.4220, -122.0840",
+    "createdAt": "2025-12-01T09:21:49.099057"
+  },
+  {
+    "id": "494a3ceb-1a09-4e2f-b083-766fff31b089",
+    "name": "Soujanya P",
+    "email": "soujanya@gmail.com",
+    "password": "$2b$12$k6M0mx7IraP2/9JwcfbE0uEhVKDkG9TagyzYQNxh6ph/EYjQBPb/u",
+    "phone": "1234567890",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "37.4220, -122.0840",
+    "createdAt": "2025-12-01T09:59:34.051576"
+  }
+]

@@ -1,0 +1,2032 @@
+[
+  {
+    "id": "523bf925-6188-43eb-b813-61dfe9e04ad0",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "septempunctata",
+        "confidence": 0.9222171306610107
+      },
+      {
+        "pestType": "prasina",
+        "confidence": 0.0519256591796875
+      },
+      {
+        "pestType": "viridula",
+        "confidence": 0.008513852022588253
+      }
+    ],
+    "timestamp": "2025-12-01T14:57:22.784846",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "Uploaded file: TEST_CORRECT_septempunctata.wav",
+    "recordingDuration": 4.0,
+    "audioPath": null,
+    "createdAt": "2025-12-01T09:27:23.684671"
+  },
+  {
+    "id": "4c9fd3bd-57c5-4f14-87ec-13e9504e4cac",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "absoluta",
+        "confidence": 0.6960009336471558
+      },
+      {
+        "pestType": "prasina",
+        "confidence": 0.07131469994783401
+      },
+      {
+        "pestType": "persicae",
+        "confidence": 0.06627412140369415
+      }
+    ],
+    "timestamp": "2025-12-01T14:58:12.793081",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "Uploaded file: TEST_persicae.wav",
+    "recordingDuration": 4.0,
+    "audioPath": null,
+    "createdAt": "2025-12-01T09:28:13.709655"
+  },
+  {
+    "id": "25de8236-d4fc-4fbe-95f0-4a84de35b542",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "absoluta",
+        "confidence": 0.6960009336471558
+      },
+      {
+        "pestType": "prasina",
+        "confidence": 0.07131469994783401
+      },
+      {
+        "pestType": "persicae",
+        "confidence": 0.06627412140369415
+      }
+    ],
+    "timestamp": "2025-12-01T14:58:22.803732",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "Uploaded file: TEST_persicae.wav",
+    "recordingDuration": 4.0,
+    "audioPath": null,
+    "createdAt": "2025-12-01T09:28:23.721575"
+  },
+  {
+    "id": "c8365cb6-c840-40bb-9515-c3317b40d5c8",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "nebulos",
+        "confidence": 0.620490312576294
+      },
+      {
+        "pestType": "prasina",
+        "confidence": 0.12896427512168884
+      },
+      {
+        "pestType": "halys",
+        "confidence": 0.0752183273434639
+      }
+    ],
+    "timestamp": "2025-12-01T14:58:37.806826",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "Uploaded file: TEST_WRONG_Actual_balteatus_Pred_nebulos.wav",
+    "recordingDuration": 4.0,
+    "audioPath": null,
+    "createdAt": "2025-12-01T09:28:38.723681"
+  },
+  {
+    "id": "730fc4f7-017a-4b28-84c7-abb96366eb47",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "balteatus",
+        "confidence": 0.6885524988174438
+      },
+      {
+        "pestType": "nebulos",
+        "confidence": 0.2732110619544983
+      },
+      {
+        "pestType": "terrestris",
+        "confidence": 0.034016650170087814
+      }
+    ],
+    "timestamp": "2025-12-01T15:25:58.070739",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "37.4220, -122.0840",
+    "recordingDuration": 4.0,
+    "audioPath": null,
+    "createdAt": "2025-12-01T09:55:58.897939"
+  },
+  {
+    "id": "d6c2d3ce-6fb1-4cbf-8a6e-00300e04e554",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "balteatus",
+        "confidence": 0.9985654950141907
+      },
+      {
+        "pestType": "terrestris",
+        "confidence": 0.0010769033106043935
+      },
+      {
+        "pestType": "nebulos",
+        "confidence": 0.0003006355545949191
+      }
+    ],
+    "timestamp": "2025-12-01T15:26:51.011584",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "37.4220, -122.0840",
+    "recordingDuration": 4.0,
+    "audioPath": null,
+    "createdAt": "2025-12-01T09:56:51.832463"
+  },
+  {
+    "id": "eaf957b1-e1dd-4774-bca2-15b93c4bd62b",
+    "userId": "494a3ceb-1a09-4e2f-b083-766fff31b089",
+    "detectedPests": [
+      {
+        "pestType": "absoluta",
+        "confidence": 0.6960009336471558
+      },
+      {
+        "pestType": "prasina",
+        "confidence": 0.07131469994783401
+      },
+      {
+        "pestType": "persicae",
+        "confidence": 0.06627412140369415
+      }
+    ],
+    "timestamp": "2025-12-01T15:29:48.118647",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "Uploaded file: TEST_persicae.wav",
+    "recordingDuration": 4.0,
+    "audioPath": null,
+    "createdAt": "2025-12-01T09:59:48.964234"
+  },
+  {
+    "id": "30fbf10e-129f-4dbf-bf75-f91b102aa594",
+    "userId": "494a3ceb-1a09-4e2f-b083-766fff31b089",
+    "detectedPests": [
+      {
+        "pestType": "absoluta",
+        "confidence": 0.6960009336471558
+      },
+      {
+        "pestType": "prasina",
+        "confidence": 0.07131469994783401
+      },
+      {
+        "pestType": "persicae",
+        "confidence": 0.06627412140369415
+      }
+    ],
+    "timestamp": "2025-12-01T15:30:04.129913",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "Uploaded file: CORRECT_absoluta.wav",
+    "recordingDuration": 4.0,
+    "audioPath": null,
+    "createdAt": "2025-12-01T10:00:04.953138"
+  },
+  {
+    "id": "d0e11d01-0aa3-44ab-8309-fcd221eebec3",
+    "userId": "494a3ceb-1a09-4e2f-b083-766fff31b089",
+    "detectedPests": [
+      {
+        "pestType": "absoluta",
+        "confidence": 0.6328747868537903
+      },
+      {
+        "pestType": "nebulos",
+        "confidence": 0.217860147356987
+      },
+      {
+        "pestType": "persicae",
+        "confidence": 0.0687205120921135
+      }
+    ],
+    "timestamp": "2025-12-01T15:30:07.991012",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "Uploaded file: CORRECT_absoluta.wav",
+    "recordingDuration": 4.0,
+    "audioPath": null,
+    "createdAt": "2025-12-01T10:00:08.806844"
+  },
+  {
+    "id": "f265e683-1d8c-4517-9871-607f25a38177",
+    "userId": "494a3ceb-1a09-4e2f-b083-766fff31b089",
+    "detectedPests": [
+      {
+        "pestType": "balteatus",
+        "confidence": 0.9715545773506165
+      },
+      {
+        "pestType": "terrestris",
+        "confidence": 0.017837263643741608
+      },
+      {
+        "pestType": "nebulos",
+        "confidence": 0.010162746533751488
+      }
+    ],
+    "timestamp": "2025-12-01T16:06:05.584040",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "37.4220, -122.0840",
+    "recordingDuration": 4.0,
+    "audioPath": null,
+    "createdAt": "2025-12-01T10:36:06.389057"
+  },
+  {
+    "id": "14219d8e-fd5c-48b8-8244-90123bcba9cb",
+    "userId": "494a3ceb-1a09-4e2f-b083-766fff31b089",
+    "detectedPests": [
+      {
+        "pestType": "balteatus",
+        "confidence": 0.9781679511070251
+      },
+      {
+        "pestType": "terrestris",
+        "confidence": 0.015459229238331318
+      },
+      {
+        "pestType": "nebulos",
+        "confidence": 0.005482013802975416
+      }
+    ],
+    "timestamp": "2025-12-01T16:15:05.931453",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "37.4220, -122.0840",
+    "recordingDuration": 4.0,
+    "audioPath": null,
+    "createdAt": "2025-12-01T10:45:06.732466"
+  },
+  {
+    "id": "fb18c685-ef49-49cc-9ba2-0b951a98c066",
+    "userId": "494a3ceb-1a09-4e2f-b083-766fff31b089",
+    "detectedPests": [
+      {
+        "pestType": "absoluta",
+        "confidence": 0.6328747868537903
+      },
+      {
+        "pestType": "nebulos",
+        "confidence": 0.217860147356987
+      },
+      {
+        "pestType": "persicae",
+        "confidence": 0.0687205120921135
+      }
+    ],
+    "timestamp": "2025-12-01T16:15:31.951802",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "Uploaded file: CORRECT_absoluta.wav",
+    "recordingDuration": 4.0,
+    "audioPath": null,
+    "createdAt": "2025-12-01T10:45:32.773168"
+  },
+  {
+    "id": "f884e0de-74e3-4da0-8fda-839cd650499c",
+    "userId": "494a3ceb-1a09-4e2f-b083-766fff31b089",
+    "detectedPests": [
+      {
+        "pestType": "absoluta",
+        "confidence": 0.6328747868537903
+      },
+      {
+        "pestType": "nebulos",
+        "confidence": 0.217860147356987
+      },
+      {
+        "pestType": "persicae",
+        "confidence": 0.0687205120921135
+      }
+    ],
+    "timestamp": "2025-12-01T16:15:35.518749",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "Uploaded file: CORRECT_absoluta.wav",
+    "recordingDuration": 4.0,
+    "audioPath": null,
+    "createdAt": "2025-12-01T10:45:36.349933"
+  },
+  {
+    "id": "3cea5833-b46a-403a-8996-a717757be11a",
+    "userId": "494a3ceb-1a09-4e2f-b083-766fff31b089",
+    "detectedPests": [
+      {
+        "pestType": "septempunctata",
+        "confidence": 0.4764116704463959
+      },
+      {
+        "pestType": "halys",
+        "confidence": 0.234491229057312
+      },
+      {
+        "pestType": "prasina",
+        "confidence": 0.11193789541721344
+      }
+    ],
+    "timestamp": "2025-12-01T16:15:48.962075",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "Uploaded file: TEST_WRONG_Actual_viridula_Pred_septempunctata.wav",
+    "recordingDuration": 4.0,
+    "audioPath": null,
+    "createdAt": "2025-12-01T10:45:49.792232"
+  },
+  {
+    "id": "74dd4520-ab70-4510-b21d-6dbbeb775747",
+    "userId": "494a3ceb-1a09-4e2f-b083-766fff31b089",
+    "detectedPests": [
+      {
+        "pestType": "balteatus",
+        "confidence": 0.9939508438110352
+      },
+      {
+        "pestType": "nebulos",
+        "confidence": 0.002837756182998419
+      },
+      {
+        "pestType": "terrestris",
+        "confidence": 0.0026222236920148134
+      }
+    ],
+    "timestamp": "2025-12-01T16:17:21.030778",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "37.4220, -122.0840",
+    "recordingDuration": 4.0,
+    "audioPath": null,
+    "createdAt": "2025-12-01T10:47:21.853821"
+  },
+  {
+    "id": "a1b37e8f-9bf7-44b2-8a55-77ea0c756dfb",
+    "userId": "494a3ceb-1a09-4e2f-b083-766fff31b089",
+    "detectedPests": [
+      {
+        "pestType": "balteatus",
+        "confidence": 0.9946975708007812
+      },
+      {
+        "pestType": "terrestris",
+        "confidence": 0.0022156371269375086
+      },
+      {
+        "pestType": "nebulos",
+        "confidence": 0.001966683892533183
+      }
+    ],
+    "timestamp": "2025-12-01T16:19:20.117350",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "37.4220, -122.0840",
+    "recordingDuration": 2.0,
+    "audioPath": null,
+    "createdAt": "2025-12-01T10:49:20.965390"
+  },
+  {
+    "id": "7b874d24-94d3-43d4-b6ee-a1b165c357d2",
+    "userId": "494a3ceb-1a09-4e2f-b083-766fff31b089",
+    "detectedPests": [
+      {
+        "pestType": "balteatus",
+        "confidence": 0.9980629086494446
+      },
+      {
+        "pestType": "terrestris",
+        "confidence": 0.0016393590485677123
+      },
+      {
+        "pestType": "nebulos",
+        "confidence": 0.00016874392167665064
+      }
+    ],
+    "timestamp": "2025-12-01T16:19:22.300297",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "37.4220, -122.0840",
+    "recordingDuration": 4.0,
+    "audioPath": null,
+    "createdAt": "2025-12-01T10:49:23.132814"
+  },
+  {
+    "id": "90119fc1-dcc9-46eb-bf26-55566bde63c9",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "viridula",
+        "confidence": 0.2568206489086151
+      },
+      {
+        "pestType": "prasina",
+        "confidence": 0.19991852343082428
+      },
+      {
+        "pestType": "halys",
+        "confidence": 0.17815835773944855
+      }
+    ],
+    "timestamp": "2025-12-01T18:47:04.044650",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "Uploaded file: WRONG_Actual_absoluta_Pred_viridula.wav",
+    "recordingDuration": 4.0,
+    "audioPath": null,
+    "createdAt": "2025-12-01T13:17:05.054791"
+  },
+  {
+    "id": "f5cc4596-9dee-4361-af45-f70a0e06c958",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "balteatus",
+        "confidence": 0.992337167263031
+      },
+      {
+        "pestType": "nebulos",
+        "confidence": 0.005726192612200975
+      },
+      {
+        "pestType": "terrestris",
+        "confidence": 0.0017543607391417027
+      }
+    ],
+    "timestamp": "2025-12-02T20:15:10.916630",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "37.4220, -122.0840",
+    "recordingDuration": 4.0,
+    "audioPath": null,
+    "createdAt": "2025-12-02T14:45:11.142530"
+  },
+  {
+    "id": "bde1666b-f84d-44ae-b235-9b18b2adf9ed",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "nebulos",
+        "confidence": 0.620490312576294
+      },
+      {
+        "pestType": "prasina",
+        "confidence": 0.12896427512168884
+      },
+      {
+        "pestType": "halys",
+        "confidence": 0.0752183273434639
+      }
+    ],
+    "timestamp": "2025-12-02T20:17:20.936337",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "Uploaded file: TEST_WRONG_Actual_balteatus_Pred_nebulos.wav",
+    "recordingDuration": 4.0,
+    "audioPath": null,
+    "createdAt": "2025-12-02T14:47:21.171774"
+  },
+  {
+    "id": "9f2d5130-c4ee-402a-883e-c564f3c2d5e3",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "septempunctata",
+        "confidence": 0.9222171306610107
+      },
+      {
+        "pestType": "prasina",
+        "confidence": 0.0519256591796875
+      },
+      {
+        "pestType": "viridula",
+        "confidence": 0.008513852022588253
+      }
+    ],
+    "timestamp": "2025-12-02T20:17:48.960040",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "Uploaded file: TEST_CORRECT_septempunctata.wav",
+    "recordingDuration": 4.0,
+    "audioPath": null,
+    "createdAt": "2025-12-02T14:47:49.209198"
+  },
+  {
+    "id": "7b9d3f65-0465-4b25-a269-d38a6dc2251a",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "absoluta",
+        "confidence": 0.6328747868537903
+      },
+      {
+        "pestType": "nebulos",
+        "confidence": 0.217860147356987
+      },
+      {
+        "pestType": "persicae",
+        "confidence": 0.0687205120921135
+      }
+    ],
+    "timestamp": "2025-12-02T21:19:18.474176",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "Uploaded file: CORRECT_absoluta.wav",
+    "recordingDuration": 4.0,
+    "audioPath": null,
+    "createdAt": "2025-12-02T15:49:18.707295"
+  },
+  {
+    "id": "7795e8e0-c5e1-41b3-b810-1f69eab3e278",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "balteatus",
+        "confidence": 0.9802
+      },
+      {
+        "pestType": "terrestris",
+        "confidence": 0.0171
+      },
+      {
+        "pestType": "nebulos",
+        "confidence": 0.0106
+      }
+    ],
+    "timestamp": "2025-12-04T15:42:04.400537",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "37.4220, -122.0840",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "createdAt": "2025-12-04T10:12:05.252354"
+  },
+  {
+    "id": "d6bf60e4-2ae2-44ba-bc3f-1fa9b2a030fe",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "balteatus",
+        "confidence": 0.9083
+      },
+      {
+        "pestType": "terrestris",
+        "confidence": 0.0876
+      },
+      {
+        "pestType": "septempunctata",
+        "confidence": 0.0034
+      }
+    ],
+    "timestamp": "2025-12-04T22:28:57.043190",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "37.4220, -122.0840",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "createdAt": "2025-12-04T16:58:57.653027"
+  },
+  {
+    "id": "1f326ef6-b528-4abb-be01-5ffb77b2aaec",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "balteatus",
+        "confidence": 0.9994
+      },
+      {
+        "pestType": "terrestris",
+        "confidence": 0.0004
+      },
+      {
+        "pestType": "nebulos",
+        "confidence": 0.0002
+      }
+    ],
+    "timestamp": "2025-12-04T22:43:37.790227",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "37.4220, -122.0840",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "createdAt": "2025-12-04T17:14:00.455967"
+  },
+  {
+    "id": "91ae9c6d-6a24-4e7c-aa9d-f744ee60ab59",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "absoluta",
+        "confidence": 0.6271450519561768
+      },
+      {
+        "pestType": "nebulos",
+        "confidence": 0.21841341257095337
+      },
+      {
+        "pestType": "persicae",
+        "confidence": 0.07236867398023605
+      }
+    ],
+    "timestamp": "2025-12-04T22:49:41.005342",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "Uploaded file: CORRECT_absoluta.wav",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "createdAt": "2025-12-04T17:20:03.685069"
+  },
+  {
+    "id": "b2a9f4d1-3f82-4cf0-a575-af49a2e23708",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "balteatus",
+        "confidence": 0.9827
+      },
+      {
+        "pestType": "terrestris",
+        "confidence": 0.0147
+      },
+      {
+        "pestType": "nebulos",
+        "confidence": 0.0088
+      }
+    ],
+    "timestamp": "2025-12-05T02:49:52.148638",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "37.4220, -122.0840",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "createdAt": "2025-12-04T21:19:52.068470"
+  },
+  {
+    "id": "85eb536b-4df7-4149-9be8-3fbdf28a60b1",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "prasina",
+        "confidence": 0.4775125980377197
+      },
+      {
+        "pestType": "halys",
+        "confidence": 0.4137142598628998
+      },
+      {
+        "pestType": "terrestris",
+        "confidence": 0.10538828372955322
+      }
+    ],
+    "timestamp": "2025-12-05T02:50:38.136606",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "Uploaded file: 2022224-14-57_Myzus_persicae_000000_s6_ch0.wav",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "createdAt": "2025-12-04T21:20:38.042580"
+  },
+  {
+    "id": "b770d3a1-0f2e-4b4b-86fb-f404a84cefa2",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "balteatus",
+        "confidence": 0.9213
+      },
+      {
+        "pestType": "terrestris",
+        "confidence": 0.0744
+      },
+      {
+        "pestType": "nebulos",
+        "confidence": 0.0138
+      }
+    ],
+    "timestamp": "2025-12-05T02:56:39.388401",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "37.4220, -122.0840",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "createdAt": "2025-12-04T21:26:39.291676"
+  },
+  {
+    "id": "19a8e6c4-825a-4340-8708-a0614817c264",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "balteatus",
+        "confidence": 0.9931
+      },
+      {
+        "pestType": "terrestris",
+        "confidence": 0.0053
+      },
+      {
+        "pestType": "septempunctata",
+        "confidence": 0.0015
+      }
+    ],
+    "timestamp": "2025-12-05T04:11:22.340934",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "37.4220, -122.0840",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "createdAt": "2025-12-04T22:41:22.262486"
+  },
+  {
+    "id": "a8ada2ac-aa6f-406e-ab17-9504839213c0",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "absoluta",
+        "confidence": 0.6271450519561768
+      },
+      {
+        "pestType": "nebulos",
+        "confidence": 0.21841341257095337
+      },
+      {
+        "pestType": "persicae",
+        "confidence": 0.07236867398023605
+      }
+    ],
+    "timestamp": "2025-12-05T04:12:16.342985",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "Uploaded file: CORRECT_absoluta.wav",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "createdAt": "2025-12-04T22:42:16.271122"
+  },
+  {
+    "id": "5d9848ab-47e1-41cf-a705-d06153b2b3fc",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "absoluta",
+        "confidence": 0.6707918643951416
+      },
+      {
+        "pestType": "persicae",
+        "confidence": 0.0887678861618042
+      },
+      {
+        "pestType": "prasina",
+        "confidence": 0.07296425849199295
+      }
+    ],
+    "timestamp": "2025-12-05T04:13:58.399641",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "Uploaded file: TEST_persicae.wav",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "createdAt": "2025-12-04T22:43:58.338393"
+  },
+  {
+    "id": "98bc29f1-efcd-4db8-ba6b-204818348084",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "balteatus",
+        "confidence": 0.9822
+      },
+      {
+        "pestType": "terrestris",
+        "confidence": 0.0168
+      },
+      {
+        "pestType": "nebulos",
+        "confidence": 0.0015
+      }
+    ],
+    "timestamp": "2025-12-05T04:16:57.531513",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "37.4220, -122.0840",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "createdAt": "2025-12-04T22:46:57.452044"
+  },
+  {
+    "id": "dc49e8cb-3abb-4b15-9553-0bfe61d477ea",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "absoluta",
+        "confidence": 0.6271450519561768
+      },
+      {
+        "pestType": "nebulos",
+        "confidence": 0.21841341257095337
+      },
+      {
+        "pestType": "persicae",
+        "confidence": 0.07236867398023605
+      }
+    ],
+    "timestamp": "2025-12-05T04:19:42.627981",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "Uploaded file: CORRECT_absoluta.wav",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "createdAt": "2025-12-04T22:49:42.550566"
+  },
+  {
+    "id": "1e034efd-34ff-41d1-a49c-0a340ccc12b8",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "balteatus",
+        "confidence": 0.9987
+      },
+      {
+        "pestType": "terrestris",
+        "confidence": 0.0012
+      },
+      {
+        "pestType": "nebulos",
+        "confidence": 0.0001
+      }
+    ],
+    "timestamp": "2025-12-05T04:20:04.643459",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "37.4220, -122.0840",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "createdAt": "2025-12-04T22:50:04.578165"
+  },
+  {
+    "id": "747a139c-ec4e-4ee3-b8a8-930f57f0f5a2",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "balteatus",
+        "confidence": 0.9075
+      },
+      {
+        "pestType": "terrestris",
+        "confidence": 0.0715
+      },
+      {
+        "pestType": "septempunctata",
+        "confidence": 0.0249
+      }
+    ],
+    "timestamp": "2025-12-05T04:26:50.916616",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "37.4220, -122.0840",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "createdAt": "2025-12-04T22:56:50.817916"
+  },
+  {
+    "id": "6daf24bc-8ea8-4b1e-bbd3-500ee8a03cc1",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "balteatus",
+        "confidence": 0.9956
+      },
+      {
+        "pestType": "nebulos",
+        "confidence": 0.003
+      },
+      {
+        "pestType": "terrestris",
+        "confidence": 0.0025
+      }
+    ],
+    "timestamp": "2025-12-05T04:27:47.969581",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "37.4220, -122.0840",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "createdAt": "2025-12-04T22:57:47.896096"
+  },
+  {
+    "id": "c0c43e63-7746-458f-aa36-d7ef21c30ea2",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "absoluta",
+        "confidence": 0.5225525498390198
+      },
+      {
+        "pestType": "septempunctata",
+        "confidence": 0.19697685539722443
+      },
+      {
+        "pestType": "halys",
+        "confidence": 0.07231318950653076
+      }
+    ],
+    "timestamp": "2025-12-05T04:33:56.198836",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "Uploaded file: TEST_WRONG_Actual_prasina_Pred_absoluta.wav",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "createdAt": "2025-12-04T23:03:56.118054"
+  },
+  {
+    "id": "afd6ca67-3f62-42b9-a49e-cd94e5e97c1b",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "balteatus",
+        "confidence": 0.9778
+      },
+      {
+        "pestType": "terrestris",
+        "confidence": 0.0214
+      },
+      {
+        "pestType": "nebulos",
+        "confidence": 0.0027
+      }
+    ],
+    "timestamp": "2025-12-05T04:46:00.672189",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "37.4220, -122.0840",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "createdAt": "2025-12-04T23:16:00.588999"
+  },
+  {
+    "id": "c22d3548-7c9b-4e13-adcc-227e81911124",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "balteatus",
+        "confidence": 0.9988
+      },
+      {
+        "pestType": "terrestris",
+        "confidence": 0.0012
+      },
+      {
+        "pestType": "nebulos",
+        "confidence": 0.0
+      }
+    ],
+    "timestamp": "2025-12-05T04:46:52.698046",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "37.4220, -122.0840",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "createdAt": "2025-12-04T23:16:52.645452"
+  },
+  {
+    "id": "820f1946-5552-4d5b-b6d9-167be39281a2",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "balteatus",
+        "confidence": 0.9205
+      },
+      {
+        "pestType": "terrestris",
+        "confidence": 0.0683
+      },
+      {
+        "pestType": "nebulos",
+        "confidence": 0.0193
+      }
+    ],
+    "timestamp": "2025-12-05T04:48:52.778670",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "37.4220, -122.0840",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "createdAt": "2025-12-04T23:18:52.705911"
+  },
+  {
+    "id": "e776efae-a112-4d62-910e-2eed5f0190b5",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "balteatus",
+        "confidence": 0.9966
+      },
+      {
+        "pestType": "terrestris",
+        "confidence": 0.0032
+      },
+      {
+        "pestType": "nebulos",
+        "confidence": 0.0003
+      }
+    ],
+    "timestamp": "2025-12-05T04:50:52.855113",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "37.4220, -122.0840",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "createdAt": "2025-12-04T23:20:52.771495"
+  },
+  {
+    "id": "5a1ce16b-83a0-4ed9-83eb-b7abbef16a38",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "septempunctata",
+        "confidence": 0.31844088435173035
+      },
+      {
+        "pestType": "halys",
+        "confidence": 0.3173421323299408
+      },
+      {
+        "pestType": "viridula",
+        "confidence": 0.1519598811864853
+      }
+    ],
+    "timestamp": "2025-12-05T04:51:07.861750",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "Uploaded file: TEST_WRONG_Actual_viridula_Pred_septempunctata.wav",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "createdAt": "2025-12-04T23:21:07.785489"
+  },
+  {
+    "id": "a808b9f4-788e-4dc5-b257-d12079be3ffc",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "nebulos",
+        "confidence": 0.6131457686424255
+      },
+      {
+        "pestType": "prasina",
+        "confidence": 0.13184577226638794
+      },
+      {
+        "pestType": "halys",
+        "confidence": 0.07904420793056488
+      }
+    ],
+    "timestamp": "2025-12-05T06:45:22.786870",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "Uploaded file: TEST_WRONG_Actual_balteatus_Pred_nebulos.wav",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "createdAt": "2025-12-05T01:15:24.033172"
+  },
+  {
+    "id": "e80d4bdb-2bef-4ac0-9d17-64faabd1dec9",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "balteatus",
+        "confidence": 0.9963
+      },
+      {
+        "pestType": "terrestris",
+        "confidence": 0.0027
+      },
+      {
+        "pestType": "nebulos",
+        "confidence": 0.0014
+      }
+    ],
+    "timestamp": "2025-12-05T06:45:44.762587",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "37.4220, -122.0840",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "createdAt": "2025-12-05T01:15:46.007092"
+  },
+  {
+    "id": "f0efb138-8a71-4bf4-81cf-a33e18bf028c",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "balteatus",
+        "confidence": 0.983
+      },
+      {
+        "pestType": "nebulos",
+        "confidence": 0.0158
+      },
+      {
+        "pestType": "terrestris",
+        "confidence": 0.0122
+      }
+    ],
+    "timestamp": "2025-12-05T06:53:35.082587",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "37.4220, -122.0840",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "createdAt": "2025-12-05T01:23:36.311862"
+  },
+  {
+    "id": "ca52ff9c-7abe-4cbf-adb0-2bb18ddf5331",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "balteatus",
+        "confidence": 0.8998
+      },
+      {
+        "pestType": "terrestris",
+        "confidence": 0.0884
+      },
+      {
+        "pestType": "septempunctata",
+        "confidence": 0.0107
+      }
+    ],
+    "timestamp": "2025-12-05T06:56:32.193515",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "37.4220, -122.0840",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "createdAt": "2025-12-05T01:26:33.426667"
+  },
+  {
+    "id": "5bc60b03-6b91-413c-a461-bbca1a230219",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "absoluta",
+        "confidence": 0.5225525498390198
+      },
+      {
+        "pestType": "septempunctata",
+        "confidence": 0.19697685539722443
+      },
+      {
+        "pestType": "halys",
+        "confidence": 0.07231318950653076
+      }
+    ],
+    "timestamp": "2025-12-05T06:58:57.289237",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "Uploaded file: TEST_WRONG_Actual_prasina_Pred_absoluta.wav",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "createdAt": "2025-12-05T01:28:58.517109"
+  },
+  {
+    "id": "5d434810-bd7c-4e4c-94b9-847a3579bb31",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "balteatus",
+        "confidence": 0.9965
+      },
+      {
+        "pestType": "terrestris",
+        "confidence": 0.0033
+      },
+      {
+        "pestType": "septempunctata",
+        "confidence": 0.0001
+      }
+    ],
+    "timestamp": "2025-12-05T06:59:19.302949",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "37.4220, -122.0840",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "createdAt": "2025-12-05T01:29:20.554388"
+  },
+  {
+    "id": "7d9a78f9-61f7-4715-ae9b-3156d90ee23c",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "balteatus",
+        "confidence": 0.9298
+      },
+      {
+        "pestType": "terrestris",
+        "confidence": 0.0603
+      },
+      {
+        "pestType": "nebulos",
+        "confidence": 0.0167
+      }
+    ],
+    "timestamp": "2025-12-05T07:01:28.381910",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "37.4220, -122.0840",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "createdAt": "2025-12-05T01:31:29.616671"
+  },
+  {
+    "id": "aba048ab-fedf-4daf-b485-1ca6aa2ebe8c",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "balteatus",
+        "confidence": 0.9921
+      },
+      {
+        "pestType": "terrestris",
+        "confidence": 0.0071
+      },
+      {
+        "pestType": "nebulos",
+        "confidence": 0.0017
+      }
+    ],
+    "timestamp": "2025-12-05T07:04:35.508870",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "37.4220, -122.0840",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "preventionTips": "Here are three short pest control tips for the mentioned species:\n\n* Balteatus (a type of beetle): \n    \u2022 Use neem oil to repel and kill balteatus beetles\n    \u2022 Remove weeds and debris to reduce beetle habitats\n    \u2022 Apply insecticidal soap to infested areas\n\n* Terrestris (a type of ant): \n    \u2022 Seal entry points to prevent terrestris ants from entering your home\n    \u2022 Use natural deterrents like cinnamon or cayenne pepper to repel ants\n    \u2022 Apply baits containing boric acid to control ant colonies\n\n* Nebulos (a type of fungus gnat): \n    \u2022 Allow the soil to dry slightly between waterings to reduce fungus g",
+    "createdAt": "2025-12-05T01:34:37.563301"
+  },
+  {
+    "id": "26a3fae4-2283-4b18-bc2f-f078c6274810",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "balteatus",
+        "confidence": 0.9949
+      },
+      {
+        "pestType": "terrestris",
+        "confidence": 0.0049
+      },
+      {
+        "pestType": "nebulos",
+        "confidence": 0.0005
+      }
+    ],
+    "timestamp": "2025-12-05T07:16:41.684869",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "37.4220, -122.0840",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "preventionTips": "Here are three short pest control tips for the mentioned insects:\n\n\u2022 For Lasius balteatus (a species of ant), seal all entry points and keep your home clean, as they are attracted to sweet or sticky substances.\n\u2022 For Formica terrestris (also known as the red wood ant), remove food sources and debris, and consider using natural deterrents like cinnamon or citrus to repel them.\n\u2022 For Zebra spiders (Salticus nebulos, also known as nebulos), keep your home dry and reduce clutter, as these spiders prefer damp environments and webs can accumulate in messy areas.",
+    "createdAt": "2025-12-05T01:46:42.726732"
+  },
+  {
+    "id": "447b0bb3-931c-460e-9152-06a713d736b7",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "absoluta",
+        "confidence": 0.6271450519561768
+      },
+      {
+        "pestType": "nebulos",
+        "confidence": 0.21841341257095337
+      },
+      {
+        "pestType": "persicae",
+        "confidence": 0.07236867398023605
+      }
+    ],
+    "timestamp": "2025-12-05T07:28:27.137018",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "Uploaded file: CORRECT_absoluta.wav",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "preventionTips": "Here are three short pest control tips, one for each of the mentioned pests:\n\n\u2022 **Tomato pinworm (Tuta absoluta)**: Use fine-mesh row covers to prevent adults from laying eggs on tomato plants, and apply insecticidal soap or neem oil to control infestations.\n\u2022 **Greenhouse whitefly (Trialeurodes nebulosus, possibly referred to as nebulos)**: Introduce natural predators like Encarsia formosa, a parasitic wasp, to control whitefly populations, and use yellow sticky traps to monitor and capture adult whiteflies.\n\u2022 **Potato aphid (Macrosiphum persicae, possibly referred to as persicae)**: Apply a soap solution",
+    "createdAt": "2025-12-05T01:58:27.966359"
+  },
+  {
+    "id": "dcc9e0af-be4f-4c39-9b60-30f07692acf2",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "absoluta",
+        "confidence": 0.6271450519561768
+      },
+      {
+        "pestType": "nebulos",
+        "confidence": 0.21841341257095337
+      },
+      {
+        "pestType": "persicae",
+        "confidence": 0.07236867398023605
+      }
+    ],
+    "timestamp": "2025-12-05T07:33:31.323023",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "Uploaded file: CORRECT_absoluta.wav",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "preventionTips": "Here are three short pest control tips, one for each of the mentioned pests:\n\n\u2022 Tomato leafminer (Tuta absoluta): Use fine-mesh row covers to prevent adult moths from laying eggs on the plants, and apply insecticidal soap or neem oil to control the larvae.\n\u2022 Nebulos (likely a reference to the Diamondback moth, Plutella xylostella, or a similar species): Practice good sanitation by removing weeds and debris, and apply Bt (Bacillus thuringiensis) or spinosad to control the larvae.\n\u2022 Potato aphid (Macrosiphum euphorbiae, also known as the green peach aphid, Myzus persicae): Use neem oil",
+    "createdAt": "2025-12-05T02:03:32.118385"
+  },
+  {
+    "id": "b4224289-b87e-40b6-b80e-f3acd1610993",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "balteatus",
+        "confidence": 0.8801
+      },
+      {
+        "pestType": "terrestris",
+        "confidence": 0.0861
+      },
+      {
+        "pestType": "septempunctata",
+        "confidence": 0.0378
+      }
+    ],
+    "timestamp": "2025-12-05T07:34:31.355437",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "37.4220, -122.0840",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "preventionTips": "Here are three short pest control tips for the mentioned species:\n\n\u2022 For the balteatus (likely referring to the Lygaeus balteatus, a type of seed bug), seal entry points around your home and remove weeds or debris that may attract them.\n\u2022 For the terrestris (likely referring to the Lasius terrestris, a type of common black ant), keep your home clean, store food in sealed containers, and eliminate standing water to reduce attractants.\n\u2022 For the septempunctata (likely referring to the Coccinella septempunctata, a type of lady beetle), while generally beneficial, if they become a nuisance, seal entry points and use yellow sticky traps or soap solutions to deter them from entering your",
+    "createdAt": "2025-12-05T02:04:32.227666"
+  },
+  {
+    "id": "56fc2f57-0377-496f-8223-564caab22751",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "balteatus",
+        "confidence": 0.9752
+      },
+      {
+        "pestType": "terrestris",
+        "confidence": 0.0233
+      },
+      {
+        "pestType": "septempunctata",
+        "confidence": 0.0019
+      }
+    ],
+    "timestamp": "2025-12-05T07:36:07.438821",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "37.4220, -122.0840",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "preventionTips": "Here are three short pest control tips for the mentioned species, which are likely referring to the following insects:\n- Balteatus: possibly a type of beetle or insect with this name\n- Terrestris: possibly the earthworm or a species with this name, but in pest control, it could refer to insects like the ground beetle or ground-nesting wasps and bees\n- Septempunctata: likely the seven-spotted ladybug (Coccinella septempunctata), which can be a pest in certain situations\n\nGiven the potential for these to be pests in specific contexts (like the ladybug in agricultural settings), here are general tips that could apply to managing or controlling pests that might fit these descriptions:\n\n\u2022 For Bal",
+    "createdAt": "2025-12-05T02:06:08.690797"
+  },
+  {
+    "id": "7a2d507f-af55-4430-a2af-ab0ad052efec",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "Brown Marmorated Stink Bug (Halyomorpha halys)",
+        "confidence": 0.5844588875770569
+      },
+      {
+        "pestType": "Southern Green Stink Bug (Nezara viridula)",
+        "confidence": 0.4097135365009308
+      },
+      {
+        "pestType": "Tomato Leaf Miner (Tuta absoluta)",
+        "confidence": 0.002927647205069661
+      }
+    ],
+    "timestamp": "2025-12-05T11:14:02.908049",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "Uploaded file: TEST_WRONG_Actual_balteatus_Pred_nebulos.wav",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "preventionTips": "Here are three short pest control tips for each of the mentioned pests:\n\n\u2022 **Brown Marmorated Stink Bug (Halyomorpha halys)**: Seal all entry points around your home, including vents and cracks, to prevent stink bugs from entering. Use diatomaceous earth or insecticidal soap to control outdoor populations. Remove weeds and debris that can attract stink bugs.\n\n\u2022 **Southern Green Stink Bug (Nezara viridula)**: Hand-pick stink bugs from plants, especially during the early stages of infestation. Use row covers to prevent stink bugs from reaching your crops. Apply pyrethrin-based insecticides to control severe infestations, but be cautious of potential harm to beneficial insects",
+    "createdAt": "2025-12-05T05:44:05.211362"
+  },
+  {
+    "id": "68d5f09c-e604-4615-a07d-aeb04b016f07",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "Brown Marmorated Stink Bug (Halyomorpha halys)",
+        "confidence": 0.642831563949585
+      },
+      {
+        "pestType": "Southern Green Stink Bug (Nezara viridula)",
+        "confidence": 0.3478332757949829
+      },
+      {
+        "pestType": "Green Peach Aphid (Myzus persicae)",
+        "confidence": 0.0045525734312832355
+      }
+    ],
+    "timestamp": "2025-12-05T11:16:10.818247",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "Uploaded file: 202261-15-3_Halyomorpha_halys_000000_s3_ch0.wav",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "preventionTips": "Here are three short pest control tips for each of the mentioned pests:\n\n\u2022 **Brown Marmorated Stink Bug (Halyomorpha halys)**: Seal all entry points around homes and buildings to prevent overwintering, use row covers to protect sensitive crops, and employ insecticidal soap or pyrethrin sprays for targeted control.\n\u2022 **Southern Green Stink Bug (Nezara viridula)**: Use cultural controls like removing weeds and debris that provide shelter, apply insecticides like pyrethroids or neonicotinoids, and introduce natural predators like the parasitic wasp Trissolcus basalis.\n\u2022 **Green Peach Aphid (Myzus persicae)**: Inspect plants regularly",
+    "createdAt": "2025-12-05T05:46:12.282047"
+  },
+  {
+    "id": "3a53736f-e818-446d-bf98-08b7d75c8e1d",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "Green Peach Aphid (Myzus persicae)",
+        "confidence": 0.36560899019241333
+      },
+      {
+        "pestType": "Tomato Leaf Miner (Tuta absoluta)",
+        "confidence": 0.3451818823814392
+      },
+      {
+        "pestType": "Greenhouse Whitefly (Trialeurodes vaporariorum)",
+        "confidence": 0.2029675841331482
+      }
+    ],
+    "timestamp": "2025-12-05T11:16:24.805670",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "Uploaded file: 202262-15-28_Nezara_viridula_000000_s1_ch0.wav",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "preventionTips": "Here are three short pest control tips for each of the mentioned pests:\n\n\u2022 **Green Peach Aphid (Myzus persicae)**: Use neem oil or insecticidal soap to control aphid populations, introduce natural predators like ladybugs or lacewings, and remove weeds that can harbor aphids.\n\u2022 **Tomato Leaf Miner (Tuta absoluta)**: Use fine-mesh row covers to prevent adult moths from laying eggs, apply insecticides like spinosad or pyrethroids, and practice good sanitation by removing infested leaves and weeds.\n\u2022 **Greenhouse Whitefly (Trialeurodes vaporariorum)**: Introduce natural predators like Encarsia formosa or Delphastus catal",
+    "createdAt": "2025-12-05T05:46:26.362254"
+  },
+  {
+    "id": "9d905bb8-ba2e-4722-a65b-922797f72896",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "Tomato Leaf Miner (Tuta absoluta)",
+        "confidence": 0.4212200939655304
+      },
+      {
+        "pestType": "Greenhouse Whitefly (Trialeurodes vaporariorum)",
+        "confidence": 0.21858640015125275
+      },
+      {
+        "pestType": "Green Peach Aphid (Myzus persicae)",
+        "confidence": 0.178096204996109
+      }
+    ],
+    "timestamp": "2025-12-05T11:16:35.779840",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "Uploaded file: 202275-15-46_Myzus_persicae_000000_s1_ch0.wav",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "preventionTips": "Here are three short pest control tips for each of the mentioned pests:\n\n\u2022 **Tomato Leaf Miner (Tuta absoluta)**: Use fine-mesh row covers to prevent adult moths from laying eggs on plants.\n\u2022 **Greenhouse Whitefly (Trialeurodes vaporariorum)**: Introduce natural predators like Encarsia formosa, a parasitic wasp that targets whitefly nymphs.\n\u2022 **Green Peach Aphid (Myzus persicae)**: Spray plants with a strong jet of water to dislodge aphids, and encourage beneficial insects like ladybugs that prey on aphids.",
+    "createdAt": "2025-12-05T05:46:38.698279"
+  },
+  {
+    "id": "09983416-893f-4c64-9174-6453ae7c6ad8",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "Brown Marmorated Stink Bug (Halyomorpha halys)",
+        "confidence": 0.6673
+      },
+      {
+        "pestType": "Southern Green Stink Bug (Nezara viridula)",
+        "confidence": 0.3319
+      },
+      {
+        "pestType": "Green Peach Aphid (Myzus persicae)",
+        "confidence": 0.0004
+      }
+    ],
+    "timestamp": "2025-12-05T11:17:15.811578",
+    "latitude": 37.4219983,
+    "longitude": -122.084,
+    "address": "37.4220, -122.0840",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "preventionTips": "Here are three short pest control tips for each of the mentioned pests:\n\n**Brown Marmorated Stink Bug (Halyomorpha halys)**\n\u2022 Seal all entry points to prevent the bugs from entering homes and buildings\n\u2022 Use row covers to protect plants from stink bug damage in gardens and farms\n\u2022 Implement integrated pest management (IPM) strategies that include insecticides, biological control, and cultural controls\n\n**Southern Green Stink Bug (Nezara viridula)**\n\u2022 Remove weeds and debris that provide shelter for the stink bugs\n\u2022 Use insecticidal soap or pyrethrin sprays to control infestations on plants\n\u2022 Practice crop rotation and sanitation to reduce the risk of stink bug inf",
+    "createdAt": "2025-12-05T05:47:17.102162"
+  },
+  {
+    "id": "94839d44-14b9-47a3-8b81-1c41b30cef5a",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "Tomato Leaf Miner (Tuta absoluta)",
+        "confidence": 0.2817
+      },
+      {
+        "pestType": "Southern Green Stink Bug (Nezara viridula)",
+        "confidence": 0.2777
+      },
+      {
+        "pestType": "Green Peach Aphid (Myzus persicae)",
+        "confidence": 0.2446
+      }
+    ],
+    "timestamp": "2025-12-05T12:39:35.759543",
+    "latitude": 0.0,
+    "longitude": 0.0,
+    "address": "0.0000, 0.0000",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "preventionTips": "Here are three short pest control tips for each of the mentioned pests:\n\n\u2022 **Tomato Leaf Miner (Tuta absoluta)**: Use fine-mesh row covers to prevent adults from laying eggs on plants, practice good sanitation by removing infested leaves and stems, and introduce natural enemies like Trichogramma wasps to control the pest.\n\u2022 **Southern Green Stink Bug (Nezara viridula)**: Hand-pick and destroy eggs and nymphs, use insecticidal soap or neem oil to control infestations, and plant resistant crop varieties to reduce damage.\n\u2022 **Green Peach Aphid (Myzus persicae)**: Spray plants with a strong jet of water to dislodge aphids, introduce",
+    "createdAt": "2025-12-05T07:09:36.370704"
+  },
+  {
+    "id": "133fbb0f-461a-41b0-b48d-e999b8794f7a",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "Brown Marmorated Stink Bug (Halyomorpha halys)",
+        "confidence": 0.5592537522315979
+      },
+      {
+        "pestType": "Southern Green Stink Bug (Nezara viridula)",
+        "confidence": 0.44073981046676636
+      },
+      {
+        "pestType": "Tomato Leaf Miner (Tuta absoluta)",
+        "confidence": 4.396451004140545e-06
+      }
+    ],
+    "timestamp": "2025-12-05T12:40:15.247542",
+    "latitude": 0.0,
+    "longitude": 0.0,
+    "address": "Uploaded file: 202261-15-3_Halyomorpha_halys_000000_s23_ch0.wav",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "preventionTips": "Here are three short pest control tips for each of the mentioned pests:\n\n* Brown Marmorated Stink Bug (Halyomorpha halys):\n    \u2022 Seal all entry points to prevent the bugs from entering your home, including cracks and crevices around windows, doors, and vents.\n    \u2022 Use physical barriers such as fine-mesh screens to keep the bugs out of gardens and crops.\n    \u2022 Apply insecticidal soap or pyrethrin sprays to infested areas, targeting the bugs directly.\n* Southern Green Stink Bug (Nezara viridula):\n    \u2022 Hand-pick the bugs from infested plants, dropping them into a bucket of soapy water to kill them.\n    \u2022 Use row covers to prevent",
+    "createdAt": "2025-12-05T07:10:15.469302"
+  },
+  {
+    "id": "414d32f3-9534-46f1-a67d-8323874adb8e",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "Brown Marmorated Stink Bug (Halyomorpha halys)",
+        "confidence": 0.9932899475097656
+      },
+      {
+        "pestType": "Southern Green Stink Bug (Nezara viridula)",
+        "confidence": 0.006591595243662596
+      },
+      {
+        "pestType": "Green Peach Aphid (Myzus persicae)",
+        "confidence": 0.0001130713353632018
+      }
+    ],
+    "timestamp": "2025-12-05T13:27:31.293342",
+    "latitude": 14.4781329,
+    "longitude": 75.8852406,
+    "address": "Uploaded file: 3_CORRECT_Halyomorphahaly-Halyomorphahaly.wav",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "preventionTips": "Here are three short pest control tips for each of the mentioned pests:\n\n\u2022 **Brown Marmorated Stink Bug (Halyomorpha halys)**: Seal all entry points around your home, including cracks and crevices, to prevent stink bugs from entering. Use a vacuum cleaner to remove stink bugs from surfaces, and consider using insecticidal soap or pyrethrin sprays for outdoor control.\n\u2022 **Southern Green Stink Bug (Nezara viridula)**: Hand-pick stink bugs from plants, especially in the early morning when they are most active. Use row covers to prevent stink bugs from reaching plants, and apply insecticides like pyrethroids or neem oil to control infest",
+    "createdAt": "2025-12-05T07:57:30.202175"
+  },
+  {
+    "id": "c3c180b0-3875-4021-891d-0955213adbb7",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "Brown Marmorated Stink Bug (Halyomorpha halys)",
+        "confidence": 0.9932899475097656
+      },
+      {
+        "pestType": "Southern Green Stink Bug (Nezara viridula)",
+        "confidence": 0.006591595243662596
+      },
+      {
+        "pestType": "Green Peach Aphid (Myzus persicae)",
+        "confidence": 0.0001130713353632018
+      }
+    ],
+    "timestamp": "2025-12-05T13:38:14.915099",
+    "latitude": 14.478081,
+    "longitude": 75.8851907,
+    "address": "Uploaded file: 3_CORRECT_Halyomorphahaly-Halyomorphahaly.wav",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "preventionTips": "Here are three short pest control tips for each of the mentioned insects:\n\n**Brown Marmorated Stink Bug (Halyomorpha halys)**\n\u2022 Seal all entry points around homes and buildings to prevent invasion\n\u2022 Use row covers to protect crops from stink bug damage\n\u2022 Implement integrated pest management (IPM) strategies that include insecticide applications and biological control methods\n\n**Southern Green Stink Bug (Nezara viridula)**\n\u2022 Remove weeds and debris that provide shelter for stink bugs\n\u2022 Use insecticidal soap or pyrethrin sprays to control stink bug populations\n\u2022 Plant resistant crop varieties to reduce stink bug damage\n\n**Green Peach Aphid (Myzus persicae)",
+    "createdAt": "2025-12-05T08:08:13.774782"
+  },
+  {
+    "id": "8d1d831c-5e55-4da1-bbf3-f3ca099b270d",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "Brown Marmorated Stink Bug (Halyomorpha halys)",
+        "confidence": 0.9932899475097656
+      },
+      {
+        "pestType": "Southern Green Stink Bug (Nezara viridula)",
+        "confidence": 0.006591595243662596
+      },
+      {
+        "pestType": "Green Peach Aphid (Myzus persicae)",
+        "confidence": 0.0001130713353632018
+      }
+    ],
+    "timestamp": "2025-12-05T13:49:29.510403",
+    "latitude": 14.4781495,
+    "longitude": 75.8852416,
+    "address": "Uploaded file: 3_CORRECT_Halyomorphahaly-Halyomorphahaly.wav",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "preventionTips": "Here are three short pest control tips for each of the mentioned pests:\n\n\u2022 **Brown Marmorated Stink Bug (Halyomorpha halys)**: Seal all entry points around your home, including cracks and crevices, to prevent stink bugs from entering. Use insecticidal soap or pyrethrin sprays to control infestations. Remove weeds and debris from your yard, as these can attract stink bugs.\n\n\u2022 **Southern Green Stink Bug (Nezara viridula)**: Use row covers to prevent stink bugs from reaching your plants. Apply insecticides containing pyrethroids or neem oil to control infestations. Keep your yard clean, and remove any plants that are heavily infested",
+    "createdAt": "2025-12-05T08:19:28.484662"
+  },
+  {
+    "id": "9141501d-63d1-45aa-8409-4f59345080b1",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "Brown Marmorated Stink Bug (Halyomorpha halys)",
+        "confidence": 0.9932899475097656
+      },
+      {
+        "pestType": "Southern Green Stink Bug (Nezara viridula)",
+        "confidence": 0.006591595243662596
+      },
+      {
+        "pestType": "Green Peach Aphid (Myzus persicae)",
+        "confidence": 0.0001130713353632018
+      }
+    ],
+    "timestamp": "2025-12-05T13:50:53.046957",
+    "latitude": 14.4781491,
+    "longitude": 75.8852413,
+    "address": "Uploaded file: 3_CORRECT_Halyomorphahaly-Halyomorphahaly.wav",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "preventionTips": "Here are three short pest control tips for each of the mentioned pests:\n\n**Brown Marmorated Stink Bug (Halyomorpha halys)**\n\u2022 Seal all entry points around your home, including cracks and crevices, to prevent stink bugs from entering.\n\u2022 Use insecticidal soap or pyrethrin sprays to control stink bug populations on plants and surfaces.\n\u2022 Remove weeds and debris from your yard, as these can attract stink bugs and provide them with shelter.\n\n**Southern Green Stink Bug (Nezara viridula)**\n\u2022 Hand-pick stink bugs from plants, especially in the early morning or evening when they are most active.\n\u2022 Use row covers to prevent stink bugs from reaching",
+    "createdAt": "2025-12-05T08:20:51.864493"
+  },
+  {
+    "id": "f7a1c5f6-ff3c-46cc-a5ed-58f02275b8dd",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "Brown Marmorated Stink Bug (Halyomorpha halys)",
+        "confidence": 0.9932899475097656
+      },
+      {
+        "pestType": "Southern Green Stink Bug (Nezara viridula)",
+        "confidence": 0.006591595243662596
+      },
+      {
+        "pestType": "Green Peach Aphid (Myzus persicae)",
+        "confidence": 0.0001130713353632018
+      }
+    ],
+    "timestamp": "2025-12-05T13:51:53.344843",
+    "latitude": 14.4781283,
+    "longitude": 75.8852211,
+    "address": "Uploaded file: 3_CORRECT_Halyomorphahaly-Halyomorphahaly.wav",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "preventionTips": "Here are three short pest control tips for each of the mentioned pests:\n\n**Brown Marmorated Stink Bug (Halyomorpha halys)**\n\u2022 Seal all entry points around homes and buildings to prevent invasion\n\u2022 Use row covers or fine-mesh screens to protect plants from stink bug damage\n\u2022 Apply insecticidal soap or pyrethrin sprays to infested areas, targeting adult bugs and nymphs\n\n**Southern Green Stink Bug (Nezara viridula)**\n\u2022 Hand-pick and destroy eggs and nymphs to reduce population growth\n\u2022 Use trap crops like mustard or radish to lure stink bugs away from valuable crops\n\u2022 Spray infested areas with neem oil or spinosad to",
+    "createdAt": "2025-12-05T08:21:52.332381"
+  },
+  {
+    "id": "a210d0ca-d936-4e23-9c81-cb012c7d9dbd",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "Brown Marmorated Stink Bug (Halyomorpha halys)",
+        "confidence": 0.9932899475097656
+      },
+      {
+        "pestType": "Southern Green Stink Bug (Nezara viridula)",
+        "confidence": 0.006591595243662596
+      },
+      {
+        "pestType": "Green Peach Aphid (Myzus persicae)",
+        "confidence": 0.0001130713353632018
+      }
+    ],
+    "timestamp": "2025-12-05T13:51:54.293056",
+    "latitude": 14.4781283,
+    "longitude": 75.8852211,
+    "address": "Uploaded file: 3_CORRECT_Halyomorphahaly-Halyomorphahaly.wav",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "preventionTips": "Here are three short pest control tips for each of the mentioned pests:\n\n**Brown Marmorated Stink Bug (Halyomorpha halys)**\n\u2022 Seal all entry points around homes and buildings to prevent invasion\n\u2022 Use physical barriers like fine-mesh screens to keep them out of gardens\n\u2022 Apply insecticidal soap or pyrethrin sprays to infested areas\n\n**Southern Green Stink Bug (Nezara viridula)**\n\u2022 Hand-pick and destroy eggs and nymphs to prevent population growth\n\u2022 Use row covers to protect plants from adult stink bugs\n\u2022 Spray infested areas with neem oil or insecticidal soap to repel and kill stink bugs\n\n**Green Peach Aphid (",
+    "createdAt": "2025-12-05T08:21:53.201347"
+  },
+  {
+    "id": "e5432da4-4c03-4467-83ea-d762c9d6cae3",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "Brown Marmorated Stink Bug (Halyomorpha halys)",
+        "confidence": 0.9932899475097656
+      },
+      {
+        "pestType": "Southern Green Stink Bug (Nezara viridula)",
+        "confidence": 0.006591595243662596
+      },
+      {
+        "pestType": "Green Peach Aphid (Myzus persicae)",
+        "confidence": 0.0001130713353632018
+      }
+    ],
+    "timestamp": "2025-12-05T13:52:07.432099",
+    "latitude": 14.4780968,
+    "longitude": 75.8852044,
+    "address": "Uploaded file: 3_CORRECT_Halyomorphahaly-Halyomorphahaly.wav",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "preventionTips": "Here are three short pest control tips for each of the mentioned pests:\n\n* Brown Marmorated Stink Bug (Halyomorpha halys):\n    \u2022 Seal all entry points to prevent the bugs from entering homes and buildings\n    \u2022 Use row covers to protect plants from stink bug damage in gardens and agricultural fields\n    \u2022 Apply insecticidal soap or pyrethrin sprays to control infestations on plants\n* Southern Green Stink Bug (Nezara viridula):\n    \u2022 Hand-pick and destroy eggs and nymphs to prevent population growth\n    \u2022 Use neem oil or insecticidal soap to control infestations on plants\n    \u2022 Apply diatomaceous earth around plants to dehydrate and kill",
+    "createdAt": "2025-12-05T08:22:06.285264"
+  },
+  {
+    "id": "ffa2c531-1b1a-446b-a36e-4ec49746a9fc",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "Brown Marmorated Stink Bug (Halyomorpha halys)",
+        "confidence": 0.9932899475097656
+      },
+      {
+        "pestType": "Southern Green Stink Bug (Nezara viridula)",
+        "confidence": 0.006591595243662596
+      },
+      {
+        "pestType": "Green Peach Aphid (Myzus persicae)",
+        "confidence": 0.0001130713353632018
+      }
+    ],
+    "timestamp": "2025-12-05T13:56:26.904572",
+    "latitude": 14.4781033,
+    "longitude": 75.8852176,
+    "address": "Uploaded file: 3_CORRECT_Halyomorphahaly-Halyomorphahaly.wav",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "preventionTips": "Here are three short pest control tips for each of the mentioned insects:\n\n\u2022 **Brown Marmorated Stink Bug (Halyomorpha halys)**: Seal all entry points to prevent infestation, use insecticidal soap or pyrethrin sprays for control, and remove weeds and debris that provide shelter.\n\u2022 **Southern Green Stink Bug (Nezara viridula)**: Use row covers to prevent bugs from reaching plants, apply insecticides like pyrethroids or neem oil, and maintain good garden hygiene to reduce egg-laying sites.\n\u2022 **Green Peach Aphid (Myzus persicae)**: Spray plants with a strong jet of water to dislodge aphids, introduce natural predators like",
+    "createdAt": "2025-12-05T08:26:25.909595"
+  },
+  {
+    "id": "2e248685-19f7-4fc0-bfcd-a22ed3a92010",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "Brown Marmorated Stink Bug (Halyomorpha halys)",
+        "confidence": 0.9932899475097656
+      },
+      {
+        "pestType": "Southern Green Stink Bug (Nezara viridula)",
+        "confidence": 0.006591595243662596
+      },
+      {
+        "pestType": "Green Peach Aphid (Myzus persicae)",
+        "confidence": 0.0001130713353632018
+      }
+    ],
+    "timestamp": "2025-12-05T13:56:44.184352",
+    "latitude": 14.4780976,
+    "longitude": 75.8852129,
+    "address": "Uploaded file: 3_CORRECT_Halyomorphahaly-Halyomorphahaly.wav",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "preventionTips": "Here are three short pest control tips for each of the mentioned pests:\n\n**Brown Marmorated Stink Bug (Halyomorpha halys)**\n\u2022 Seal all entry points around homes and buildings to prevent invasion\n\u2022 Use row covers or fine-mesh screens to protect plants from stink bug damage\n\u2022 Apply insecticidal soap or pyrethrin sprays to control infestations\n\n**Southern Green Stink Bug (Nezara viridula)**\n\u2022 Hand-pick stink bugs from plants, especially in the early morning when they are most active\n\u2022 Use trap crops like mustard or radish to lure stink bugs away from desired plants\n\u2022 Apply neem oil or spinosad sprays to control st",
+    "createdAt": "2025-12-05T08:26:43.043918"
+  },
+  {
+    "id": "716aff10-e3a4-4ace-997a-46bfad7d596a",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "Brown Marmorated Stink Bug (Halyomorpha halys)",
+        "confidence": 0.9932899475097656
+      },
+      {
+        "pestType": "Southern Green Stink Bug (Nezara viridula)",
+        "confidence": 0.006591595243662596
+      },
+      {
+        "pestType": "Green Peach Aphid (Myzus persicae)",
+        "confidence": 0.0001130713353632018
+      }
+    ],
+    "timestamp": "2025-12-05T14:14:50.389204",
+    "latitude": 14.4780803,
+    "longitude": 75.8851968,
+    "address": "Uploaded file: 3_CORRECT_Halyomorphahaly-Halyomorphahaly.wav",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "preventionTips": "Here are three short pest control tips for each of the mentioned pests:\n\n**Brown Marmorated Stink Bug (Halyomorpha halys)**\n\u2022 Seal all entry points around homes and buildings to prevent invasion\n\u2022 Use row covers to protect plants from stink bug damage in gardens and farms\n\u2022 Apply insecticidal soap or pyrethrin sprays to control infestations on plants\n\n**Southern Green Stink Bug (Nezara viridula)**\n\u2022 Remove weeds and debris that provide shelter for stink bugs\n\u2022 Use trap crops, such as sunflowers or mustard, to lure stink bugs away from valuable crops\n\u2022 Apply neem oil or spinosad sprays to control stink bug populations on",
+    "createdAt": "2025-12-05T08:44:50.549794"
+  },
+  {
+    "id": "51e4c38f-a6a9-49ae-90b6-9ab301f0177c",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "Brown Marmorated Stink Bug (Halyomorpha halys)",
+        "confidence": 0.9932899475097656
+      },
+      {
+        "pestType": "Southern Green Stink Bug (Nezara viridula)",
+        "confidence": 0.006591595243662596
+      },
+      {
+        "pestType": "Green Peach Aphid (Myzus persicae)",
+        "confidence": 0.0001130713353632018
+      }
+    ],
+    "timestamp": "2025-12-05T14:15:38.734154",
+    "latitude": 14.4780796,
+    "longitude": 75.8852216,
+    "address": "Uploaded file: 3_CORRECT_Halyomorphahaly-Halyomorphahaly.wav",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "preventionTips": "Here are three short pest control tips for each of the mentioned pests:\n\n**Brown Marmorated Stink Bug (Halyomorpha halys)**\n\u2022 Seal all entry points to prevent the bugs from entering homes and buildings\n\u2022 Use insecticidal soap or pyrethrin sprays to control infestations on plants\n\u2022 Remove weeds and debris around gardens and yards to reduce shelter and food sources\n\n**Southern Green Stink Bug (Nezara viridula)**\n\u2022 Hand-pick and destroy eggs and nymphs to prevent population growth\n\u2022 Use row covers to protect plants from adult stink bugs\n\u2022 Apply insecticides like pyrethroids or neem oil to control severe infestations\n\n**Green Peach Aph",
+    "createdAt": "2025-12-05T08:45:38.807324"
+  },
+  {
+    "id": "1a835357-e26c-4bd2-b00b-1128448b32bf",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "Brown Marmorated Stink Bug (Halyomorpha halys)",
+        "confidence": 0.9932899475097656
+      },
+      {
+        "pestType": "Southern Green Stink Bug (Nezara viridula)",
+        "confidence": 0.006591595243662596
+      },
+      {
+        "pestType": "Green Peach Aphid (Myzus persicae)",
+        "confidence": 0.0001130713353632018
+      }
+    ],
+    "timestamp": "2025-12-05T14:54:10.693419",
+    "latitude": 14.4781115,
+    "longitude": 75.885202,
+    "address": "Uploaded file: 3_CORRECT_Halyomorphahaly-Halyomorphahaly.wav",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "preventionTips": "Here are three short pest control tips for each of the mentioned pests:\n\n\u2022 **Brown Marmorated Stink Bug (Halyomorpha halys)**: Seal all entry points around homes and buildings to prevent infestation, use insecticidal soap or pyrethrin sprays to control outdoor populations, and remove weeds and debris that provide shelter for the bugs.\n\u2022 **Southern Green Stink Bug (Nezara viridula)**: Use row covers to prevent stink bugs from reaching crops, apply insecticides containing pyrethroids or neonicotinoids to control severe infestations, and introduce natural predators like parasitic wasps to the area.\n\u2022 **Green Peach Aphid (Myzus persicae)**",
+    "createdAt": "2025-12-05T09:24:09.704651"
+  },
+  {
+    "id": "fc87f0c5-57d3-41e9-91c5-3736dae8d73c",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "Brown Marmorated Stink Bug (Halyomorpha halys)",
+        "confidence": 0.9932899475097656
+      },
+      {
+        "pestType": "Southern Green Stink Bug (Nezara viridula)",
+        "confidence": 0.006591595243662596
+      },
+      {
+        "pestType": "Green Peach Aphid (Myzus persicae)",
+        "confidence": 0.0001130713353632018
+      }
+    ],
+    "timestamp": "2025-12-05T14:58:30.108258",
+    "latitude": 14.4781214,
+    "longitude": 75.8851977,
+    "address": "Uploaded file: 3_CORRECT_Halyomorphahaly-Halyomorphahaly.wav",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "preventionTips": "Here are three short pest control tips for each of the mentioned pests:\n\n**Brown Marmorated Stink Bug (Halyomorpha halys)**\n\u2022 Seal all entry points to prevent the bugs from entering homes and buildings\n\u2022 Use insecticides or insecticidal soap to control outdoor populations\n\u2022 Remove weeds and debris that provide shelter for the bugs\n\n**Southern Green Stink Bug (Nezara viridula)**\n\u2022 Hand-pick and destroy eggs and nymphs to prevent population growth\n\u2022 Use row covers to prevent the bugs from reaching crops\n\u2022 Apply insecticides targeted at the bug's life stage (e.g., eggs, nymphs, or adults)\n\n**Green Peach Aphid (Myzus persicae)",
+    "createdAt": "2025-12-05T09:28:29.066848"
+  },
+  {
+    "id": "054af0ba-bf1e-4324-8cc7-5b811db9e004",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "Brown Marmorated Stink Bug (Halyomorpha halys)",
+        "confidence": 0.9932899475097656
+      },
+      {
+        "pestType": "Southern Green Stink Bug (Nezara viridula)",
+        "confidence": 0.006591595243662596
+      },
+      {
+        "pestType": "Green Peach Aphid (Myzus persicae)",
+        "confidence": 0.0001130713353632018
+      }
+    ],
+    "timestamp": "2025-12-05T15:15:45.543920",
+    "latitude": 14.478106,
+    "longitude": 75.8852168,
+    "address": "Uploaded file: 3_CORRECT_Halyomorphahaly-Halyomorphahaly.wav",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "preventionTips": "Here are three short pest control tips for each of the mentioned pests:\n\n\u2022 **Brown Marmorated Stink Bug (Halyomorpha halys)**: Seal all entry points around homes and buildings to prevent overwintering, use row covers to protect plants, and apply insecticidal soap or pyrethrin sprays to infested areas.\n\u2022 **Southern Green Stink Bug (Nezara viridula)**: Remove weeds that attract the pest, use trap crops like sunflowers or mustard to draw them away from main crops, and apply neem oil or spinosad to control infestations.\n\u2022 **Green Peach Aphid (Myzus persicae)**: Inspect plants regularly for early detection, use reflective",
+    "createdAt": "2025-12-05T09:45:44.954120"
+  },
+  {
+    "id": "fd69da67-9bc9-45bc-8086-11e24c176579",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "Brown Marmorated Stink Bug (Halyomorpha halys)",
+        "confidence": 0.9932899475097656
+      },
+      {
+        "pestType": "Southern Green Stink Bug (Nezara viridula)",
+        "confidence": 0.006591595243662596
+      },
+      {
+        "pestType": "Green Peach Aphid (Myzus persicae)",
+        "confidence": 0.0001130713353632018
+      }
+    ],
+    "timestamp": "2025-12-05T15:35:29.123071",
+    "latitude": 14.4781467,
+    "longitude": 75.8852514,
+    "address": "Uploaded file: 3_CORRECT_Halyomorphahaly-Halyomorphahaly.wav",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "preventionTips": "Here are three short pest control tips for each of the mentioned pests:\n\n* Brown Marmorated Stink Bug (Halyomorpha halys):\n    \u2022 Seal all entry points around homes and buildings to prevent invasion\n    \u2022 Use row covers or fine-mesh screens to protect plants from feeding damage\n    \u2022 Apply insecticidal soap or pyrethrin sprays to control infestations\n* Southern Green Stink Bug (Nezara viridula):\n    \u2022 Hand-pick and destroy eggs and nymphs to reduce population\n    \u2022 Use trap crops like mustard or radish to lure stink bugs away from main crops\n    \u2022 Apply neem oil or spinosad to control nymphs and adults\n* Green Peach",
+    "createdAt": "2025-12-05T10:05:28.188162"
+  },
+  {
+    "id": "c3465238-b0c4-457a-a91d-d18bd2b98c22",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "Brown Marmorated Stink Bug (Halyomorpha halys)",
+        "confidence": 0.9932899475097656
+      },
+      {
+        "pestType": "Southern Green Stink Bug (Nezara viridula)",
+        "confidence": 0.006591595243662596
+      },
+      {
+        "pestType": "Green Peach Aphid (Myzus persicae)",
+        "confidence": 0.0001130713353632018
+      }
+    ],
+    "timestamp": "2025-12-05T16:43:51.567209",
+    "latitude": 14.4781627,
+    "longitude": 75.8852404,
+    "address": "Uploaded file: 3_CORRECT_Halyomorphahaly-Halyomorphahaly.wav",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "preventionTips": "Here are three short pest control tips for each of the mentioned pests:\n\n**Brown Marmorated Stink Bug (Halyomorpha halys)**\n\u2022 Seal all entry points to prevent infestation, including cracks and crevices around doors, windows, and vents.\n\u2022 Use physical barriers like fine-mesh screens to keep stink bugs out of gardens and crops.\n\u2022 Employ insecticidal soap or pyrethrin sprays to control infestations, targeting areas where stink bugs are most active.\n\n**Southern Green Stink Bug (Nezara viridula)**\n\u2022 Hand-pick stink bugs from plants, especially in the early morning when they are most sluggish.\n\u2022 Use row covers to prevent stink bugs from",
+    "createdAt": "2025-12-05T11:13:50.768045"
+  },
+  {
+    "id": "6f42e10d-bb43-4034-93be-a48ffb73f27c",
+    "userId": "eddce1ef-ebca-45b7-9d62-18578b131227",
+    "detectedPests": [
+      {
+        "pestType": "Brown Marmorated Stink Bug (Halyomorpha halys)",
+        "confidence": 0.9932899475097656
+      },
+      {
+        "pestType": "Southern Green Stink Bug (Nezara viridula)",
+        "confidence": 0.006591595243662596
+      },
+      {
+        "pestType": "Green Peach Aphid (Myzus persicae)",
+        "confidence": 0.0001130713353632018
+      }
+    ],
+    "timestamp": "2025-12-05T17:16:51.859636",
+    "latitude": 14.4780935,
+    "longitude": 75.8851816,
+    "address": "Uploaded file: 3_CORRECT_Halyomorphahaly-Halyomorphahaly.wav",
+    "recordingDuration": 12.0,
+    "audioPath": null,
+    "preventionTips": "Here are three short pest control tips for each of the mentioned insects:\n\n**Brown Marmorated Stink Bug (Halyomorpha halys)**\n\u2022 Seal all entry points to prevent the bugs from entering homes and buildings\n\u2022 Use physical barriers like fine-mesh screens to keep them away from plants\n\u2022 Apply insecticidal soap or pyrethrin sprays to infested areas, targeting adult bugs and nymphs\n\n**Southern Green Stink Bug (Nezara viridula)**\n\u2022 Hand-pick and destroy eggs and nymphs to prevent population growth\n\u2022 Use row covers to protect plants from adult stink bugs\n\u2022 Spray insecticides like neem oil or permethrin on infested plants, targeting areas where",
+    "createdAt": "2025-12-05T11:46:51.560092"
+  }
+]
